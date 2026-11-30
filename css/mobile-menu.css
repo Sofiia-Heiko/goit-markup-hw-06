@@ -3,7 +3,6 @@
   inset: 0;
   z-index: 2000;
   display: none;
-  flex-direction: column;
   width: 100%;
   height: 100%;
   min-height: 100vh;
@@ -13,7 +12,14 @@
 }
 
 .mobile-menu-toggle:checked ~ #mobile-menu {
+  display: block;
+}
+
+.mobile-menu-container {
   display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: calc(100vh - 64px);
 }
 
 .mobile-menu-close-btn {
@@ -28,39 +34,45 @@
   border-radius: 50%;
   background-color: #e7e9fc;
   color: #2e2f42;
-  font-size: 20px;
-  line-height: 1;
   cursor: pointer;
 }
 
-.mobile-menu-nav {
+.mobile-menu-close-btn svg {
+  width: 8px;
+  height: 8px;
+}
+
+.mobile-navigation {
   margin-top: 32px;
 }
 
-.mobile-menu-list {
+.mobile-nav-list {
   display: flex;
   flex-direction: column;
   gap: 40px;
 }
 
-.mobile-menu-link {
+.mobile-nav-link {
   color: #2e2f42;
   font-size: 36px;
   line-height: 1.11;
   font-weight: 700;
 }
 
-.mobile-menu-link.current {
+.mobile-nav-link.active {
   color: #404bbf;
+}
+
+.mobile-menu-address {
+  margin-top: auto;
+  padding-top: 40px;
+  font-style: normal;
 }
 
 .mobile-menu-contacts {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin-top: auto;
-  padding-top: 40px;
-  font-style: normal;
 }
 
 .mobile-menu-phone {
@@ -92,9 +104,9 @@
   background-color: #4d5ae5;
 }
 
-.mobile-menu-social-icon {
-  width: 16px;
-  height: 16px;
+.mobile-menu-social-link svg {
+  width: 24px;
+  height: 24px;
 }
 
 @media screen and (min-width: 768px) {

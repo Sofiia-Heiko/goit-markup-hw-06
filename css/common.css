@@ -50,8 +50,10 @@ textarea {
 .container {
   width: 100%;
   max-width: 320px;
-  padding: 0 15px;
-  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .section {
@@ -67,7 +69,8 @@ textarea {
   margin-bottom: 72px;
 }
 
-.sr-only {
+.sr-only,
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;

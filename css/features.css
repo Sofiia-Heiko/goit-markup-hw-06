@@ -8,8 +8,13 @@
   width: 100%;
 }
 
-.features-icon-box {
+.features-icon {
   display: none;
+}
+
+.features-icon svg {
+  width: 64px;
+  height: 64px;
 }
 
 .features-subtitle {
@@ -52,7 +57,7 @@
     width: calc((100% - 72px) / 4);
   }
 
-  .features-icon-box {
+  .features-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -61,11 +66,6 @@
     background-color: #f4f4fd;
     border: 1px solid #8e8f99;
     border-radius: 4px;
-  }
-
-  .features-icon {
-    width: 64px;
-    height: 64px;
   }
 
   .features-subtitle {

@@ -70,7 +70,7 @@
   background-color: #31d0aa;
 }
 
-.footer-social-icon {
+.footer-social-link svg {
   width: 24px;
   height: 24px;
 }
@@ -80,7 +80,7 @@
   max-width: 288px;
 }
 
-.footer-subscribe-text {
+.footer-subscribe-title {
   margin-bottom: 16px;
   color: #ffffff;
   font-size: 16px;
@@ -96,12 +96,8 @@
   gap: 16px;
 }
 
-.subscribe-label {
-  display: block;
-  width: 100%;
-}
-
 .subscribe-input {
+  display: block;
   width: 100%;
   height: 40px;
   padding: 8px 16px;
@@ -165,7 +161,7 @@
   outline-offset: 3px;
 }
 
-.subscribe-icon {
+.subscribe-button svg {
   width: 24px;
   height: 24px;
   color: currentColor;
@@ -201,8 +197,12 @@
     gap: 24px;
   }
 
-  .subscribe-label {
+  .subscribe-input {
     width: 264px;
+  }
+
+  .subscribe-button {
+    flex-shrink: 0;
   }
 }
 
