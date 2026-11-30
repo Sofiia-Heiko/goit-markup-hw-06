@@ -1,14 +1,12 @@
 .portfolio-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   column-gap: 24px;
   row-gap: 48px;
 }
 
 .portfolio-item {
   width: 100%;
-  max-width: 360px;
   background-color: #ffffff;
   transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -16,9 +14,9 @@
 .portfolio-item:hover,
 .portfolio-item:focus-within {
   box-shadow:
-    0 2px 1px rgba(46, 47, 66, 0.08),
-    0 1px 1px rgba(46, 47, 66, 0.16),
-    0 1px 6px rgba(46, 47, 66, 0.08);
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 
 .portfolio-image-wrapper {
@@ -40,7 +38,6 @@
   width: 100%;
   height: 100%;
   padding: 40px 32px;
-  overflow-y: auto;
   color: #f4f4fd;
   background-color: #4d5ae5;
   font-size: 16px;

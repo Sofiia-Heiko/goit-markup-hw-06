@@ -25,6 +25,9 @@
 }
 
 .hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-width: 169px;
   padding: 16px 32px;
   border: none;

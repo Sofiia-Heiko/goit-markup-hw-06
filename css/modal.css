@@ -283,3 +283,26 @@
   visibility: visible;
   pointer-events: auto;
 }
+.modal-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.modal-toggle:checked ~ .backdrop {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media screen and (max-width: 420px) {
+  .modal {
+    width: calc(100% - 32px);
+    max-height: calc(100vh - 32px);
+    min-height: 0;
+    overflow-y: auto;
+    padding: 72px 16px 24px;
+  }
+}

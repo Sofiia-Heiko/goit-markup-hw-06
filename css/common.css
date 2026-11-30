@@ -41,14 +41,16 @@ textarea {
   font: inherit;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 .container {
   width: 100%;
   max-width: 320px;
-  padding: 0 16px;
+  padding: 0 15px;
   margin: 0 auto;
 }
 
