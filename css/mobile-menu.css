@@ -12,7 +12,7 @@
   background-color: #ffffff;
 }
 
-.mobile-menu.is-open {
+.mobile-menu-toggle:checked ~ #mobile-menu {
   display: flex;
 }
 
@@ -29,6 +29,7 @@
   background-color: #e7e9fc;
   color: #2e2f42;
   font-size: 20px;
+  line-height: 1;
   cursor: pointer;
 }
 
