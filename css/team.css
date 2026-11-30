@@ -1,7 +1,6 @@
-.team {
+.team-section {
   background-color: #f4f4fd;
 }
-
 .team-list {
   display: flex;
   flex-direction: column;
