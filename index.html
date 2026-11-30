@@ -26,21 +26,7 @@
   </head>
 
   <body>
-    <input
-      class="mobile-menu-toggle"
-      type="checkbox"
-      id="mobile-menu-toggle"
-      aria-label="Toggle mobile menu"
-    />
-
-    <input
-      class="modal-toggle"
-      type="checkbox"
-      id="modal-toggle"
-      aria-label="Toggle modal window"
-    />
-
-    <header class="header">
+    <header class="header" id="header">
       <div class="container header-container">
         <a class="logo" href="./index.html">
           Web<span class="logo-accent">Studio</span>
@@ -57,7 +43,7 @@
             </li>
 
             <li class="nav-item">
-              <a class="nav-link" href="#contacts">Contacts</a>
+              <a class="nav-link" href="#footer">Contacts</a>
             </li>
           </ul>
         </nav>
@@ -78,20 +64,22 @@
           </ul>
         </address>
 
-        <label
+        <button
           class="mobile-menu-open-btn"
-          for="mobile-menu-toggle"
+          type="button"
           aria-label="Open mobile menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
         >
           <svg width="24" height="24" aria-hidden="true">
             <use href="./images/icons.svg#menu"></use>
           </svg>
-        </label>
+        </button>
       </div>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero" id="hero">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
 
@@ -534,7 +522,7 @@
       </section>
     </main>
 
-    <footer class="footer" id="contacts">
+    <footer class="footer" id="footer">
       <div class="container footer-container">
         <div class="footer-info">
           <a class="logo footer-logo" href="./index.html">
@@ -612,8 +600,16 @@
     </footer>
 
     <div class="backdrop">
+      <input
+        class="modal-toggle"
+        type="checkbox"
+        id="modal-toggle"
+        aria-label="Toggle modal window"
+      />
+
       <div
         class="modal"
+        id="modal"
         role="dialog"
         aria-modal="true"
         aria-labelledby="modal-title"
@@ -731,15 +727,15 @@
 
     <div class="mobile-menu" id="mobile-menu">
       <div class="mobile-menu-container">
-        <label
+        <button
           class="mobile-menu-close-btn"
-          for="mobile-menu-toggle"
+          type="button"
           aria-label="Close mobile menu"
         >
           <svg width="8" height="8" aria-hidden="true">
             <use href="./images/icons.svg#close"></use>
           </svg>
-        </label>
+        </button>
 
         <nav class="mobile-navigation" aria-label="Mobile navigation">
           <ul class="mobile-nav-list">
@@ -752,7 +748,7 @@
             </li>
 
             <li>
-              <a class="mobile-nav-link" href="#contacts"> Contacts </a>
+              <a class="mobile-nav-link" href="#footer"> Contacts </a>
             </li>
           </ul>
         </nav>
@@ -808,5 +804,29 @@
         </ul>
       </div>
     </div>
+
+    <script>
+      const mobileMenu = document.querySelector('#mobile-menu');
+      const openMenuButton = document.querySelector('.mobile-menu-open-btn');
+      const closeMenuButton = document.querySelector('.mobile-menu-close-btn');
+      const mobileMenuLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function openMobileMenu() {
+        mobileMenu.classList.add('is-open');
+        openMenuButton.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMobileMenu() {
+        mobileMenu.classList.remove('is-open');
+        openMenuButton.setAttribute('aria-expanded', 'false');
+      }
+
+      openMenuButton.addEventListener('click', openMobileMenu);
+      closeMenuButton.addEventListener('click', closeMobileMenu);
+
+      mobileMenuLinks.forEach((link) => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+    </script>
   </body>
 </html>
