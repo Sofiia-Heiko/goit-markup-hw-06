@@ -38,7 +38,7 @@
     visibility 250ms ease;
 }
 
-.mobile-menu-toggle:checked ~ .mobile-menu {
+.mobile-menu-toggle:checked ~ #mobile-menu {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;

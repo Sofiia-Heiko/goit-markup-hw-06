@@ -25,8 +25,6 @@
   </head>
 
   <body>
-    <input class="mobile-menu-toggle" type="checkbox" id="mobile-menu-toggle" />
-
     <header class="header" id="header">
       <div class="container header-container">
         <a class="logo" href="./index.html">
@@ -62,15 +60,16 @@
           </ul>
         </address>
 
-        <label
+        <button
           class="mobile-menu-open-btn"
-          for="mobile-menu-toggle"
+          type="button"
+          popovertarget="mobile-menu"
           aria-label="Open mobile menu"
         >
           <svg width="24" height="24" aria-hidden="true">
             <use href="./images/icons.svg#menu"></use>
           </svg>
-        </label>
+        </button>
       </div>
     </header>
 
@@ -679,17 +678,19 @@
       </div>
     </div>
 
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu" popover>
       <div class="mobile-menu-container">
-        <label
+        <button
           class="mobile-menu-close-btn"
-          for="mobile-menu-toggle"
+          type="button"
+          popovertarget="mobile-menu"
+          popovertargetaction="hide"
           aria-label="Close mobile menu"
         >
           <svg width="8" height="8" aria-hidden="true">
             <use href="./images/icons.svg#close"></use>
           </svg>
-        </label>
+        </button>
 
         <nav class="mobile-navigation" aria-label="Mobile navigation">
           <ul class="mobile-nav-list">
